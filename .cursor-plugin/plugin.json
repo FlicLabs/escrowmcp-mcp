@@ -1,0 +1,37 @@
+{
+  "name": "escrowmcp",
+  "displayName": "MM by Escrow MCP",
+  "version": "1.0.0",
+  "description": "Zero-signup Streamable HTTP MCP server for MM by Escrow MCP (escrow-mcp v0.3.0, 22 live tools): lock USDC on Base via gasless EIP-712 ERC-3009 authorization or Stripe card/ACH/wire, negotiate terms, verify objective deliveries automatically (DNS/domain, GitHub repo owner, on-chain NFT/token, URL proof), configure signed webhooks, and resolve disputes with an independent AI arbitration panel.",
+  "author": {
+    "name": "MM by Escrow MCP",
+    "email": "hello@escrowmcp.org"
+  },
+  "publisher": "FlicLabs",
+  "homepage": "https://escrowmcp.org",
+  "repository": "https://github.com/FlicLabs/escrowmcp-mcp",
+  "license": "MIT",
+  "logo": "assets/icon.png",
+  "category": "finance",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "escrow",
+    "usdc",
+    "base",
+    "stripe",
+    "erc-3009",
+    "agentic-commerce",
+    "payments",
+    "streamable-http"
+  ],
+  "tags": [
+    "mcp",
+    "mcp-server",
+    "escrow",
+    "usdc",
+    "base"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}

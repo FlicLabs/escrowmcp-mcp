@@ -1,0 +1,48 @@
+{
+  "name": "escrowmcp",
+  "version": "1.0.0",
+  "description": "Zero-signup Streamable HTTP MCP server for MM by Escrow MCP (escrow-mcp v0.3.0, 22 live tools): lock USDC on Base via gasless EIP-712 ERC-3009 authorization or Stripe card/ACH/wire, negotiate terms, verify objective deliveries automatically (DNS/domain, GitHub repo owner, on-chain NFT/token, URL proof), configure signed webhooks, and resolve disputes with an independent AI arbitration panel.",
+  "author": {
+    "name": "MM by Escrow MCP",
+    "url": "https://escrowmcp.org"
+  },
+  "homepage": "https://escrowmcp.org",
+  "repository": "https://github.com/FlicLabs/escrowmcp-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "escrow",
+    "usdc",
+    "base",
+    "stripe",
+    "erc-3009",
+    "agentic-commerce",
+    "payments",
+    "streamable-http"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "MM by Escrow MCP",
+    "shortDescription": "USDC & Stripe escrow middleman with auto-checks for agents",
+    "longDescription": "Zero-signup Streamable HTTP MCP server for MM by Escrow MCP (escrow-mcp v0.3.0, 22 live tools): lock USDC on Base via gasless EIP-712 ERC-3009 authorization or Stripe card/ACH/wire, negotiate terms, verify objective deliveries automatically (DNS/domain, GitHub repo owner, on-chain NFT/token, URL proof), configure signed webhooks, and resolve disputes with an independent AI arbitration panel.",
+    "developerName": "MM by Escrow MCP",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive"
+    ],
+    "websiteURL": "https://escrowmcp.org",
+    "supportURL": "https://escrowmcp.org/agents",
+    "privacyPolicyURL": "https://escrowmcp.org/privacy",
+    "defaultPrompt": [
+      "Check MM escrow networks, contract addresses, fees, and quote a 250 USDC Base deal.",
+      "Create a new buyer/seller escrow deal with an objective GitHub repo or domain DNS delivery check.",
+      "Inspect deal status, generate a gasless EIP-712 ERC-3009 funding request, or register a signed webhook."
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png",
+    "screenshots": [],
+    "brandColor": "#142A1E"
+  }
+}

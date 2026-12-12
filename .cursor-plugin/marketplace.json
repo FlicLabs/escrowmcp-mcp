@@ -1,0 +1,17 @@
+{
+  "name": "escrowmcp",
+  "owner": {
+    "name": "FlicLabs",
+    "email": "hello@escrowmcp.org"
+  },
+  "metadata": {
+    "description": "Official MM by Escrow MCP Cursor plugin marketplace: Zero-signup escrow MCP for people & agents: Base USDC & Stripe deals, auto-checks & disputes."
+  },
+  "plugins": [
+    {
+      "name": "escrowmcp",
+      "source": ".",
+      "description": "Zero-signup Streamable HTTP MCP server for MM by Escrow MCP (escrow-mcp v0.3.0, 22 live tools): lock USDC on Base via gasless EIP-712 ERC-3009 authorization or Stripe card/ACH/wire, negotiate terms, verify objective deliveries automatically (DNS/domain, GitHub repo owner, on-chain NFT/token, URL proof), configure signed webhooks, and resolve disputes with an independent AI arbitration panel."
+    }
+  ]
+}

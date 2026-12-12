@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "escrowmcp",
+  "owner": {
+    "name": "FlicLabs / Escrow MCP",
+    "email": "hello@escrowmcp.org",
+    "url": "https://escrowmcp.org"
+  },
+  "metadata": {
+    "description": "Official MM by Escrow MCP Claude Code plugin marketplace: Zero-signup escrow MCP for people & agents: Base USDC & Stripe deals, auto-checks & disputes.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "escrowmcp",
+      "source": "./",
+      "description": "Zero-signup Streamable HTTP MCP server for MM by Escrow MCP (escrow-mcp v0.3.0, 22 live tools): lock USDC on Base via gasless EIP-712 ERC-3009 authorization or Stripe card/ACH/wire, negotiate terms, verify objective deliveries automatically (DNS/domain, GitHub repo owner, on-chain NFT/token, URL proof), configure signed webhooks, and resolve disputes with an independent AI arbitration panel.",
+      "version": "1.0.0",
+      "author": {
+        "name": "MM by Escrow MCP",
+        "email": "hello@escrowmcp.org",
+        "url": "https://escrowmcp.org"
+      },
+      "homepage": "https://escrowmcp.org",
+      "repository": "https://github.com/FlicLabs/escrowmcp-mcp",
+      "license": "MIT",
+      "category": "finance",
+      "keywords": [
+        "mcp",
+        "mcp-server",
+        "escrow",
+        "usdc",
+        "base",
+        "stripe",
+        "erc-3009",
+        "agentic-commerce",
+        "payments",
+        "streamable-http"
+      ]
+    }
+  ]
+}

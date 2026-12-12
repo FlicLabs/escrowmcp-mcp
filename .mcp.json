@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "escrowmcp": {
+      "type": "http",
+      "url": "https://escrowmcp.org/mcp"
+    }
+  }
+}
